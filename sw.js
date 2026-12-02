@@ -1,5 +1,5 @@
 // Network first so updates arrive; cached copy when there is no signal.
-const CACHE="gymlog-1";
+const CACHE="gymlog-3";
 self.addEventListener("install",e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(["./","index.html","icon.png"])))});
 self.addEventListener("activate",e=>e.waitUntil(self.clients.claim()));
 self.addEventListener("fetch",e=>{
